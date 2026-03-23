@@ -1,0 +1,235 @@
+{
+  "zerotier": {
+    "30ecc8d4e1": {
+      "name": "SCREEN-THREE",
+      "online": false,
+      "ip": "192.168.195.179",
+      "lastSeen": "unknown"
+    },
+    "3992793d5f": {
+      "name": "Carlink Cloudkey",
+      "online": false,
+      "ip": "192.168.195.250",
+      "lastSeen": "unknown"
+    },
+    "27e2624292": {
+      "name": "odin",
+      "online": false,
+      "ip": "192.168.195.245",
+      "lastSeen": "unknown"
+    },
+    "c5f7d80dbb": {
+      "name": "Halio Two",
+      "online": false,
+      "ip": "192.168.195.238",
+      "lastSeen": "unknown"
+    },
+    "e4f874a98d": {
+      "name": "e4f874a98d",
+      "online": false,
+      "ip": "10.147.19.40",
+      "lastSeen": "unknown"
+    },
+    "7655f75ff5": {
+      "name": "Skynet Charlie",
+      "online": false,
+      "ip": "192.168.195.242",
+      "lastSeen": "unknown"
+    },
+    "3a188b67e9": {
+      "name": "Skynet Delta",
+      "online": false,
+      "ip": "192.168.195.165",
+      "lastSeen": "unknown"
+    },
+    "8671751f88": {
+      "name": "PROCESSING UNIT TWO",
+      "online": false,
+      "ip": "192.168.195.33",
+      "lastSeen": "unknown"
+    },
+    "347628bc2f": {
+      "name": "MACBOOK",
+      "online": false,
+      "ip": "10.147.19.110",
+      "lastSeen": "unknown"
+    },
+    "229b0ce12a": {
+      "name": "229b0ce12a",
+      "online": false,
+      "ip": "192.168.195.204",
+      "lastSeen": "unknown"
+    },
+    "0ac428886b": {
+      "name": "ashford",
+      "online": false,
+      "ip": "192.168.195.96",
+      "lastSeen": "unknown"
+    },
+    "11b9d67764": {
+      "name": "Skynet-Bravo",
+      "online": false,
+      "ip": "192.168.195.42",
+      "lastSeen": "unknown"
+    },
+    "26db5ef53b": {
+      "name": "NOC NAS Synology",
+      "online": false,
+      "ip": "192.168.195.217",
+      "lastSeen": "unknown"
+    },
+    "26f8e49c1e": {
+      "name": "Synology NAS",
+      "online": false,
+      "ip": "192.168.195.139",
+      "lastSeen": "unknown"
+    },
+    "40d9f002b4": {
+      "name": "drone-pi",
+      "online": false,
+      "ip": "192.168.195.247",
+      "lastSeen": "unknown"
+    },
+    "1062ac0b2c": {
+      "name": "halio-van",
+      "online": false,
+      "ip": "192.168.195.161",
+      "lastSeen": "unknown"
+    },
+    "e2d37287d2": {
+      "name": "kyle-rise-kiosk",
+      "online": false,
+      "ip": "192.168.195.200",
+      "lastSeen": "unknown"
+    },
+    "08fb564e24": {
+      "name": "processing one",
+      "online": false,
+      "ip": "192.168.195.232",
+      "lastSeen": "unknown"
+    },
+    "3fcc443bba": {
+      "name": "Claude Production Server",
+      "online": false,
+      "ip": "192.168.195.159",
+      "lastSeen": "unknown"
+    }
+  },
+  "pm2": {
+    "skynet-dashboard": {
+      "status": "online",
+      "restarts": 0,
+      "memory": 20578304,
+      "checkedAt": "2026-02-26T14:20:46.218Z"
+    },
+    "pdf-service": {
+      "status": "online",
+      "restarts": 0,
+      "memory": 27213824,
+      "checkedAt": "2026-02-26T14:20:46.218Z"
+    },
+    "sentinel": {
+      "status": "online",
+      "restarts": 2,
+      "memory": 47792128,
+      "checkedAt": "2026-02-26T14:20:46.218Z"
+    },
+    "nexus": {
+      "status": "online",
+      "restarts": 1,
+      "memory": 23314432,
+      "checkedAt": "2026-02-26T14:20:46.218Z"
+    },
+    "protect-listener": {
+      "status": "stopped",
+      "restarts": 0,
+      "memory": 0,
+      "checkedAt": "2026-02-26T14:20:46.218Z"
+    },
+    "skynet-proxy": {
+      "status": "online",
+      "restarts": 10,
+      "memory": 32391168,
+      "checkedAt": "2026-02-26T14:20:46.218Z"
+    },
+    "signalforge": {
+      "status": "online",
+      "restarts": 5,
+      "memory": 327565312,
+      "checkedAt": "2026-02-26T14:20:46.218Z"
+    },
+    "kiosk-hub": {
+      "status": "online",
+      "restarts": 0,
+      "memory": 22265856,
+      "checkedAt": "2026-02-26T14:20:46.218Z"
+    },
+    "sf-client": {
+      "status": "online",
+      "restarts": 0,
+      "memory": 8781824,
+      "checkedAt": "2026-02-26T14:20:46.218Z"
+    },
+    "skynet-signage": {
+      "status": "online",
+      "restarts": 0,
+      "memory": 90914816,
+      "checkedAt": "2026-02-26T14:20:46.218Z"
+    }
+  },
+  "cameras": {
+    "greenford-overview": {
+      "active": true
+    },
+    "kyle-rise-all": {
+      "active": true
+    },
+    "kyle-rise-anpr-bollard-1": {
+      "active": true
+    },
+    "kyle-rise-anpr-bollard-2": {
+      "active": true
+    },
+    "kyle-rise-front": {
+      "active": true
+    },
+    "kyle-rise-g5-ptz": {
+      "active": true
+    },
+    "kyle-rise-ptz": {
+      "active": true
+    },
+    "kyle-rise-ramp": {
+      "active": true
+    },
+    "kyle-rise-rear": {
+      "active": true
+    },
+    "kyle-surface-anpr": {
+      "active": true
+    },
+    "kyle-surface-rear": {
+      "active": true
+    }
+  },
+  "disk": {
+    "alerted": {}
+  },
+  "api-health": {
+    "POS Backend": {
+      "up": true
+    },
+    "SentryFlow": {
+      "up": true
+    },
+    "Skynet Dashboard": {
+      "up": true
+    },
+    "Signage": {
+      "up": true
+    },
+    "Protect Listener": {
+      "up": true
+    }
+  }
+}
